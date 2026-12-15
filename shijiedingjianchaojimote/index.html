@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界顶尖超级模特大赛_超级模特赛事资讯_国际超模选拔舞台</title>
+<meta name="description" content="世界顶尖超级模特大赛官方网站，聚焦国际超模选拔、赛事资讯、赛程报名与新人模特成长，提供权威的超级模特大赛赛事解读与舞台前沿动态。">
+<meta name="keywords" content="世界顶尖超级模特大赛,超级模特大赛,国际超模选拔,模特赛事,超模舞台">
+<link rel="canonical" href="https://www.worldtopsupermodel.example/">
+<meta property="og:title" content="世界顶尖超级模特大赛_超级模特赛事资讯_国际超模选拔舞台">
+<meta property="og:description" content="聚焦国际超模选拔、赛事资讯、赛程报名与新人模特成长，呈现世界顶尖超级模特大赛的舞台魅力。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#8a3ffc;
+  --brand-deep:#5b21b6;
+  --accent:#ff4d8d;
+  --accent-soft:#ffe4ee;
+  --ink:#141122;
+  --ink-soft:#4a4558;
+  --line:#e6e2f0;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --gold:#f2b544;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,20,80,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.5px}
+h3{font-size:clamp(1.1rem,2vw,1.32rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;color:var(--brand-deep);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:.9rem;color:var(--ink);
+}
+.nav-menu{display:flex;list-style:none;gap:.2rem;margin:0;padding:0;align-items:center}
+.nav-menu a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+.nav-menu a.active{color:var(--brand-deep);font-weight:700;background:var(--accent-soft)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(255,77,141,.28),transparent 60%),
+    radial-gradient(800px 500px at 10% 110%,rgba(138,63,252,.30),transparent 60%),
+    linear-gradient(160deg,#1b1033 0%,#2b1550 45%,#3a1b63 100%);
+  color:#fff;
+  padding:clamp(2.5rem,7vw,5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(70% 70% at 50% 40%,#000 30%,transparent 100%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+  margin-bottom:1.1rem;
+}
+.hero-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(242,181,68,.24)}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);font-weight:800;letter-spacing:1px;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e6ddf7;max-width:52ch;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;box-shadow:0 12px 26px rgba(138,63,252,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,77,141,.38)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;color:var(--gold);line-height:1.2}
+.stat span{font-size:.82rem;color:#cdc0ea;letter-spacing:.5px}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.42);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-18px;background:#fff;color:var(--ink);
+  border-radius:16px;padding:.75rem 1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.7rem;font-size:.84rem;font-weight:600;
+}
+.hero-badge img{width:44px;height:44px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.hero-badge .muted{display:block;font-weight:400;color:var(--ink-soft);font-size:.76rem}
+
+/* ===== Section shells ===== */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--accent-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+
+/* ===== Cards / Grids ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(60,30,110,.14);border-color:#d8ccf5}
+.card h3{margin-bottom:.5rem;color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#f1e9ff;border-radius:8px;padding:.18rem .6rem;margin-bottom:.7rem;
+}
+.meta{font-size:.8rem;color:#8a849c;display:flex;gap:.7rem;flex-wrap:wrap}
+.feature-ic{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#f1e9ff,#ffe4ee);color:var(--brand-deep);
+  font-size:1.1rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* ===== Tabs filter ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;border-color:transparent}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 240px;max-width:360px}
+.search-wrap input{
+  flex:1;padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.result-note{font-size:.82rem;color:var(--ink-soft);margin-bottom:.6rem}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.92rem;
+}
+.empty-note.show{display:block}
+
+/* ===== News list ===== */
+.news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem}
+.news-lead{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s;
+}
+.news-lead:hover{transform:translateY(-4px)}
+.news-lead img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-lead .body{padding:1.25rem 1.4rem 1.5rem}
+.news-lead h3{font-size:1.22rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:1rem;transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#d8ccf5;transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item img{width:96px;height:72px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.news-item h4{margin:0 0 .35rem;font-size:1rem;line-height:1.45}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== Steps ===== */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem 1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+  box-shadow:0 8px 18px rgba(138,63,252,.3);
+}
+.step h3{font-size:1.05rem;margin-top:.4rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ===== Judge / profile cards ===== */
+.profile-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}
+.profile-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(60,30,110,.15)}
+.profile-card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.profile-card .body{padding:1rem 1.15rem 1.3rem}
+.profile-card .role{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.profile-card h3{font-size:1.05rem;margin:.3rem 0 .4rem;color:var(--brand-deep)}
+.profile-card p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.actions{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.pill-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;color:var(--ink-soft);font-weight:600;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.pill-btn.liked{background:#ffe4ee;border-color:#ffb3cd;color:#c41f5b}
+.pill-btn.saved{background:#eae0ff;border-color:#c3aaff;color:var(--brand-deep)}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-btn{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1.05rem 1.25rem;font-size:1rem;font-weight:700;
+  color:var(--ink);text-align:left;
+}
+.faq-btn .sign{flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-deep);font-size:1rem;transition:transform .25s}
+.faq.open .faq-btn .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq.open .faq-panel{max-height:340px;padding-bottom:1.15rem}
+.faq-panel p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,#2b1550,#5b21b6 55%,#8a3ffc);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 22px 50px rgba(60,20,120,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#ded2f7;margin-bottom:0}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#c9b9ee}
+.cta-form input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.form-msg{font-size:.84rem;color:var(--gold);min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#141122;color:#b9b2cc;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-about p{font-size:.88rem;color:#9991ae;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a839c;
+}
+
+/* ===== Floating controls ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:0;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  font-size:1.1rem;box-shadow:0 12px 26px rgba(138,63,252,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141122;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 14px 30px rgba(0,0,0,.3);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:90;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem 1rem;box-shadow:0 16px 30px rgba(60,30,110,.12);
+    display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.75rem .6rem;border-radius:10px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:0;bottom:-14px}
+  .news-item img{width:80px;height:64px}
+  .section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="世界顶尖超级模特大赛首页">
+      <span class="logo-mark" aria-hidden="true">WA</span>
+      世界顶尖超级模特大赛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">赛事概况</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#tracks">赛道方向</a></li>
+        <li><a href="#stars">选手风采</a></li>
+        <li><a href="#process">参赛流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><span class="dot" aria-hidden="true"></span>2026 赛季 · 全球同步启动</span>
+        <h1 id="heroTitle">世界顶尖超级模特大赛<em>，让每一步都成为世界看见你的时刻</em></h1>
+        <p class="hero-lead">世界顶尖超级模特大赛以国际超模选拔为核心，连接设计师、造型团队、时尚媒体与全球新锐模特。这里不只有T台与聚光灯，更是一套完整的成长体系：从台步训练、镜头表达、礼服造型到职业规划，帮助每一位追光者找到属于自己的舞台语言。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">立即提交报名意向</a>
+          <a class="btn btn-ghost" href="#news">查看最新赛事资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>42</b><span>覆盖国家与地区</span></div>
+          <div class="stat"><b>18</b><span>年赛事积淀</span></div>
+          <div class="stat"><b>1200+</b><span>年度参赛新人</span></div>
+          <div class="stat"><b>36</b><span>签约经纪机构</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="世界顶尖超级模特大赛的选手在明亮秀场上展示礼服台步" loading="eager">
+        <div class="hero-badge">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=120&q=60" width="44" height="44" alt="大赛往届冠军模特肖像">
+          <span>2025 总冠军<span class="muted">来自亚洲赛区的舞台新星</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事概况</span>
+        <h2 id="aboutTitle">世界顶尖超级模特大赛是什么</h2>
+        <p>世界顶尖超级模特大赛是一项面向全球青年模特的综合性选拔赛事。它以“专业、平等、可持续”为办赛主张，坚持公开评分、透明赛制与长期陪伴，被视为新人模特进入国际时尚产业的重要通道。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">◈</div>
+          <h3>国际级评审体系</h3>
+          <p>由时尚编辑、资深秀导、造型师与经纪公司代表组成评审团，分别从台步稳定性、镜头表现、服装理解与临场反应四个维度打分，并通过公开讲解让选手理解每一分来源。</p>
+        </article>
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">◎</div>
+          <h3>完整的成长支持</h3>
+          <p>入围选手将接受为期数周的系统训练，包括体态管理、面部表情控制、礼服与休闲装切换、走台节奏以及与摄影师的现场沟通方式，让舞台表现更自然也更专业。</p>
+        </article>
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">◆</div>
+          <h3>长期职业衔接</h3>
+          <p>赛后优秀选手可获得时装周试镜推荐、平面拍摄机会与签约沟通渠道。大赛关注的不只是名次，而是选手能否在持续的作品积累中建立稳定的职业路径。</p>
+        </article>
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">✦</div>
+          <h3>多元审美主张</h3>
+          <p>赛事鼓励不同肤色、身高与气质类型的选手参与，反对单一化外形标准。评审更看重选手对服装的表达能力，以及在高压赛场中保持稳定的专业素养。</p>
+        </article>
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">❖</div>
+          <h3>城市赛区联动</h3>
+          <p>各城市赛区围绕地域文化设计主题走秀环节，让选手在本地先完成一轮完整的舞台体验，再进入区域晋级与总决赛，降低新人首次参赛的心理门槛。</p>
+        </article>
+        <article class="card">
+          <div class="feature-ic" aria-hidden="true">❁</div>
+          <h3>公开透明的评分</h3>
+          <p>关键轮次采用现场评分与赛后复盘结合的方式，选手可在规定时间内了解评分细节，赛后也提供整体表现建议，帮助新人明确下一阶段的训练重点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事资讯</span>
+        <h2 id="newsTitle">最新动态与赛程观察</h2>
+        <p>从赛区启动、集训花絮到总决赛评审看点，这里持续记录世界顶尖超级模特大赛的每一次舞台推进，为参赛者与关注者提供清晰的信息参考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-lead">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=70" width="900" height="506" alt="参赛模特在赛前集训中进行镜头训练">
+          <div class="body">
+            <span class="tag">赛季焦点</span>
+            <h3>2026 赛季赛区选拔全面启动</h3>
+            <p>随着各城市赛区陆续开放报名，世界顶尖超级模特大赛进入新一轮选拔周期。今年的赛制进一步强化了“即兴造型理解”环节：选手需在有限准备时间内完成服装搭配思路阐述与一段短距离走秀，以此观察其对主题的敏感度与临场节奏的把控。</p>
+            <p>赛事组委会同步公布了训练课表，台步、镜头与体态管理将作为基础模块，礼服走秀与街拍摄影则作为进阶模块，帮助不同经验的选手找到合适的练习重点。</p>
+            <div class="meta"><span>2026-11-28</span><span>赛区动态</span></div>
+          </div>
+        </article>
+
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=300&q=60" width="96" height="72" alt="模特在后台准备走秀造型">
+            <div>
+              <h4>后台造型课：灯光下的肤色与妆面平衡</h4>
+              <p>造型团队分享了强光环境下的妆容重点，强调自然肤感与轮廓层次，让选手在镜头前保持真实且清晰的五官结构。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=300&q=60" width="96" height="72" alt="时尚秀场T台与观众席灯光">
+            <div>
+              <h4>秀导谈舞台：为什么台步节奏比速度更重要</h4>
+              <p>稳定的步伐与明确的停顿能够帮助观众看清服装轮廓，也便于摄影师捕捉关键瞬间，这是评审观察选手专业度的重要细节。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=300&q=60" width="96" height="72" alt="模特完成一段走秀后接受评审观察">
+            <div>
+              <h4>区域晋级赛评审观察要点公布</h4>
+              <p>评审将重点记录选手在转身、定点与表情转换时的稳定性，并在赛后给出针对性的训练建议。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=300&q=60" width="96" height="72" alt="新人模特在镜前练习台步姿态">
+            <div>
+              <h4>新人模特如何准备第一轮面试</h4>
+              <p>从步态练习到自我介绍表达，赛事导师建议用简短清晰的语言说明自己的舞台理解，避免过度使用抽象形容词。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tracks -->
+  <section class="section" id="tracks" aria-labelledby="tracksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛道方向</span>
+        <h2 id="tracksTitle">世界顶尖超级模特大赛的舞台分类</h2>
+        <p>不同赛道对应不同的表达能力与职业方向。选手可根据自身优势选择主赛道，同时保留跨赛道体验的机会，在多元舞台中找到最合适的定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="赛道筛选">
+        <button class="filter-btn active" data-filter="all">全部赛道</button>
+        <button class="filter-btn" data-filter="runway">T台礼服</button>
+        <button class="filter-btn" data-filter="camera">镜头表现</button>
+        <button class="filter-btn" data-filter="editorial">创意大片</button>
+        <button class="filter-btn" data-filter="street">街头风格</button>
+        <div class="search-wrap">
+          <label for="trackSearch" style="position:absolute;left:-9999px">搜索赛道</label>
+          <input id="trackSearch" type="search" placeholder="搜索关键词，如 礼服、镜头">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 5 条赛道信息</p>
+
+      <div class="grid grid-3" id="trackGrid">
+        <article class="card" data-cat="runway" data-keywords="t台 礼服 台步 走秀 高级定制">
+          <span class="tag">T台礼服</span>
+          <h3>高级定制礼服走秀</h3>
+          <p>聚焦长裙、礼服与结构感廓形，考察选手对服装体量的控制能力。评审关注步幅稳定、肩部放松与转身线条，尤其在长裤装切换礼服时，能否保持身体节制的舒展感。</p>
+          <div class="meta"><span>适合：气场稳定</span><span>难度 ★★★★</span></div>
+        </article>
+        <article class="card" data-cat="camera" data-keywords="镜头 表情 平面 眼神 摄影">
+          <span class="tag">镜头表现</span>
+          <h3>镜头前的情绪表达</h3>
+          <p>通过短时连续拍摄考察面部表情与眼神层次。选手需要在同组灯光下完成由平静到情绪外放的转换，让镜头读到真实变化，而不是重复同一套表情模板。</p>
+          <div class="meta"><span>适合：表达细腻</span><span>难度 ★★★</span></div>
+        </article>
+        <article class="card" data-cat="editorial" data-keywords="创意 大片 主题 造型 概念">
+          <span class="tag">创意大片</span>
+          <h3>主题概念造型演绎</h3>
+          <p>围绕既定主题完成造型协同，强调选手对色彩、材质与道具的理解。舞台上常见不对称剪裁、层叠面料与高饱和配色，需要在有限走段内讲清一个完整视觉故事。</p>
+          <div class="meta"><span>适合：想象力强</span><span>难度 ★★★★★</span></div>
+        </article>
+        <article class="card" data-cat="street" data-keywords="街头 休闲 运动 活力 城市">
+          <span class="tag">街头风格</span>
+          <h3>城市街头与运动造型</h3>
+          <p>节奏更轻快，强调自然松弛的身体语言。选手要在卫衣、工装与运动鞋的搭配中保持利落重心，避免过度摆拍，让街头感来自步伐与眼神的配合。</p>
+          <div class="meta"><span>适合：节奏感好</span><span>难度 ★★</span></div>
+        </article>
+        <article class="card" data-cat="runway camera" data-keywords="综合 决赛 全能 台步 镜头">
+          <span class="tag">综合决赛</span>
+          <h3>总决赛综合舞台</h3>
+          <p>将台步、镜头与即兴表达合并考察，选手需在连续环节中保持状态一致。总分由多轮累计，任何一个环节的明显起伏都会影响整体排名，因此稳定发挥比单点爆发更关键。</p>
+          <div class="meta"><span>适合：全面发展</span><span>难度 ★★★★★</span></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关赛道，请尝试更换关键词，例如“礼服”或“镜头”。</p>
+    </div>
+  </section>
+
+  <!-- Stars -->
+  <section class="section section-alt" id="stars" aria-labelledby="starsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">选手风采</span>
+        <h2 id="starsTitle">从赛场走向职业的年轻面孔</h2>
+        <p>她们在世界顶尖超级模特大赛的舞台上留下清晰印象，也在赛后继续积累作品。以下人物卡片记录了不同赛道的代表选手及其成长方向，欢迎点赞或收藏你关注的选手。</p>
+      </div>
+      <div class="grid grid-4" id="starGrid">
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=500&q=65" width="500" height="500" alt="礼服赛道代表选手林知夏的赛场合影">
+          <div class="body">
+            <span class="role">T台礼服 · 华东赛区</span>
+            <h3>林知夏</h3>
+            <p>以稳定的长裙转身线条见长，赛后被多家设计工作室邀请参与静态展拍摄，擅长把克制气质与廓形结构结合。</p>
+            <div class="actions">
+              <button class="pill-btn like-btn" data-count="238">♡ 点赞 <span>238</span></button>
+              <button class="pill-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=65" width="500" height="500" alt="镜头表现赛道选手周昳的妆面特写">
+          <div class="body">
+            <span class="role">镜头表现 · 华南赛区</span>
+            <h3>周昳</h3>
+            <p>面部表情层次清晰，能在十秒内完成情绪转折。赛后进入平面拍摄与短片试镜流程，是评审眼中极具可塑性的新面孔。</p>
+            <div class="actions">
+              <button class="pill-btn like-btn" data-count="196">♡ 点赞 <span>196</span></button>
+              <button class="pill-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=65" width="500" height="500" alt="街头风格赛道选手苏晚的背影走台">
+          <div class="body">
+            <span class="role">街头风格 · 西南赛区</span>
+            <h3>苏晚</h3>
+            <p>步伐轻快、节奏明确，街拍环节的自然松弛感让她在区域赛中脱颖而出，之后参与多组城市主题造型拍摄。</p>
+            <div class="actions">
+              <button class="pill-btn like-btn" data-count="174">♡ 点赞 <span>174</span></button>
+              <button class="pill-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=500&q=65" width="500" height="500" alt="创意大片赛道选手乔安在棚内拍摄的正面肖像">
+          <div class="body">
+            <span class="role">创意大片 · 华北赛区</span>
+            <h3>乔安</h3>
+            <p>善于用肢体与道具建立画面叙事，总决赛概念造型环节获得评审特别点评，认为其造型解读能力具备职业潜力。</p>
+            <div class="actions">
+              <button class="pill-btn like-btn" data-count="211">♡ 点赞 <span>211</span></button>
+              <button class="pill-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参赛流程</span>
+        <h2 id="processTitle">从报名到总决赛的四个阶段</h2>
+        <p>世界顶尖超级模特大赛采用分阶段推进的方式，帮助选手逐步进入状态。每个阶段都会提供明确的准备说明与时间节点，方便首次参赛者安排训练与行程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>线上报名与初审</h3>
+          <p>提交基本信息与近期素颜、全身及侧面照片，说明参赛方向。初审重点观察基础比例、体态与镜前状态，结果以站内消息通知。</p>
+        </article>
+        <article class="step">
+          <h3>城市赛区选拔</h3>
+          <p>选手在本地完成台步展示与即兴表达环节，赛区现场安排专业摄影与造型支持，确保每位选手都能呈现接近真实的舞台状态。</p>
+        </article>
+        <article class="step">
+          <h3>区域晋级与集训</h3>
+          <p>进入区域阶段的选手参加集中训练，覆盖体态管理、镜头表达、礼服走秀与舞台礼仪，并在模拟评审中逐步调整个人节奏。</p>
+        </article>
+        <article class="step">
+          <h3>总决赛与职业衔接</h3>
+          <p>总决赛以多轮累计评分的方式进行，赛后安排作品整理、媒体曝光与经纪机构交流，为优秀选手提供可持续的职业起点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">参赛者最关心的几个问题</h2>
+        <p>以下回答整理自赛事咨询与训练营现场反馈，帮助你更快了解世界顶尖超级模特大赛的报名条件与备赛方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false">没有太多走秀经验，可以报名吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以。赛事设有新人入门赛道，更看重基础体态、镜头状态与学习意愿。报名后可根据官方训练建议进行基础台步练习，城市赛区现场也会有简短的赛前说明。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false">身高和年龄有什么具体要求？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>不同赛道的要求有所区别。T台礼服赛道通常对身高与体态控制有更高期待，镜头表现与创意大片赛道则更强调面部表达与造型理解。具体区间以当年赛区公告为准。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false">报名需要准备哪些资料？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>建议准备近期素颜正面照、全身照、侧面照各一张，以及一段不超过三十秒的自我介绍视频。照片请使用自然光，避免过度修图，以便评审看到真实状态。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false">赛事期间是否有专业造型与摄影支持？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>城市赛区与区域晋级阶段均安排造型与摄影支持，优先保证服装与灯光的完整呈现。选手也可自备一组基础妆面用品，方便在高强度环节中补妆调整。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false">世界顶尖超级模特大赛的评分会公开吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>关键轮次采取公开评分与赛后复盘结合的方式。选手可在赛后规定时间内了解各维度得分与整体建议，帮助明确后续训练方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">准备站上世界顶尖超级模特大赛的舞台了吗</h2>
+          <p>留下你的联系方式，赛事顾问将根据你的经验与方向提供报名建议、训练重点与赛区时间安排。名额有限，建议提前完成意向登记。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinName" style="position:absolute;left:-9999px">姓名</label>
+          <input id="joinName" type="text" placeholder="你的姓名" autocomplete="name">
+          <label for="joinPhone" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="joinPhone" type="tel" placeholder="手机或邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交报名意向</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>世界顶尖超级模特大赛</h3>
+        <p>以专业选拔与长期陪伴为核心的超级模特大赛品牌，连接舞台、造型、摄影与职业机会，为全球新人模特提供清晰的成长路径。</p>
+      </div>
+      <div>
+        <h3>赛事导航</h3>
+        <ul>
+          <li><a href="#about">赛事概况</a></li>
+          <li><a href="#tracks">赛道方向</a></li>
+          <li><a href="#stars">选手风采</a></li>
+          <li><a href="#process">参赛流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资讯与帮助</h3>
+        <ul>
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名咨询</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系赛事</h3>
+        <ul>
+          <li>邮箱：join@worldtopsupermodel.example</li>
+          <li>工作时间：周一至周五 10:00—18:00</li>
+          <li>服务范围：全球参赛意向登记</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 世界顶尖超级模特大赛 · 保留所有权利</span>
+      <span>超级模特赛事资讯与新人成长平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Track filter + search */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var trackCards = document.querySelectorAll('#trackGrid .card');
+  var searchInput = document.getElementById('trackSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    trackCards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(' ');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var catOk = (currentFilter === 'all') || cats.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条赛道信息';
+    if(visible === 0){
+      emptyNote.classList.add('show');
+    } else {
+      emptyNote.classList.remove('show');
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var num = liked ? base + 1 : base;
+      btn.classList.toggle('liked', liked);
+      btn.querySelector('span').textContent = num;
+      btn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已为 ' + num + ' 位观众点赞' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，方便稍后查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('.faq-btn');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* Join form */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var phone = document.getElementById('joinPhone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写姓名和联系方式后再提交。';
+      return;
+    }
+    formMsg.textContent = '已收到 ' + name + ' 的报名意向，赛事顾问将尽快与你联系。';
+    showToast('报名意向提交成功');
+    form.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav highlight on scroll */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-menu a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "世界顶尖超级模特大赛",
+  "alternateName": "World Top Super Model Contest",
+  "url": "https://www.worldtopsupermodel.example/",
+  "description": "世界顶尖超级模特大赛官方网站，聚焦国际超模选拔、赛事资讯、赛程报名与新人模特成长。",
+  "foundingDate": "2008",
+  "slogan": "让每一步都成为世界看见你的时刻",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "赛事咨询",
+    "email": "join@worldtopsupermodel.example",
+    "availableLanguage": ["zh-CN", "en"]
+  },
+  "sameAs": [
+    "https://www.worldtopsupermodel.example/news",
+    "https://www.worldtopsupermodel.example/join"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "世界顶尖超级模特大赛",
+  "url": "https://www.worldtopsupermodel.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.worldtopsupermodel.example/#tracks?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+        </html>
