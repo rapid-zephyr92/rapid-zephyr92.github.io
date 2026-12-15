@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1314电影电视剧免费观看_高清影视在线观看_免费追剧平台</title>
+<meta name="description" content="1314电影电视剧免费观看平台，汇集高分电影、热播电视剧、综艺动漫等海量影视资源，高清流畅在线观看，随时随地免费追剧。">
+<meta name="keywords" content="1314电影电视剧免费观看,高清影视在线观看,免费追剧平台,在线电影,热播电视剧">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4f46e5;
+  --brand-2:#7c3aed;
+  --brand-soft:#eef2ff;
+  --ink:#1e2233;
+  --ink-2:#4a5166;
+  --muted:#6b7180;
+  --line:#e4e6f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#f59e0b;
+  --ok:#10b981;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,42,80,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(38px,6vw,72px) 0}
+h1,h2,h3{line-height:1.3;font-weight:800}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);margin-bottom:.5em}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{color:var(--ink-2)}
+
+/* ===== header ===== */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+.logo-badge{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:.82rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 6px 16px rgba(79,70,229,.35)
+}
+nav ul{display:flex;gap:22px;font-size:.94rem;font-weight:600;color:var(--ink-2)}
+nav a{position:relative;padding:6px 0;transition:color .2s}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);
+  border-radius:2px;transition:width .25s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.header-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:var(--brand-soft);border-radius:999px;padding:5px 6px 5px 14px;border:1px solid transparent;transition:.2s}
+.search-box:focus-within{border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px rgba(79,70,229,.12)}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink)}
+.search-box input::placeholder{color:#9aa1b4}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-weight:700;border-radius:999px;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;font-size:.9rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;padding:9px 20px;box-shadow:0 8px 20px rgba(79,70,229,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(79,70,229,.38)}
+.btn-primary:active{transform:translateY(0)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand);padding:8px 18px}
+.btn-ghost:hover{background:var(--brand-soft)}
+.btn-ghost.on{background:var(--brand);color:#fff}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;width:42px;height:42px;border-radius:10px;color:var(--brand);font-size:1.4rem}
+.menu-toggle:hover{background:var(--brand-soft)}
+:focus-visible{outline:3px solid rgba(245,158,11,.6);outline-offset:2px;border-radius:6px}
+
+/* ===== hero ===== */
+.hero{
+  background:radial-gradient(1200px 520px at 12% -10%,#e5e4ff 0%,transparent 60%),
+             radial-gradient(900px 480px at 95% 0%,#efe6ff 0%,transparent 55%),
+             linear-gradient(180deg,#fbfbff,#f7f8fc);
+  padding-top:clamp(36px,6vw,64px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  box-shadow:var(--shadow)
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(16,185,129,.16)}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:.5px}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin-top:16px;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-stats{display:flex;gap:clamp(18px,4vw,42px);margin-top:32px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:900}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 24px 50px rgba(38,42,80,.2);aspect-ratio:4/3;object-fit:cover}
+.hero-float{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:12px 16px;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-size:.86rem;font-weight:700;
+  animation:floaty 4.5s ease-in-out infinite;
+}
+.hero-float i{width:9px;height:9px;border-radius:50%;background:var(--ok);display:inline-block}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ===== section heads ===== */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head p{font-size:.95rem;max-width:44em}
+.tag-line{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:2px;margin-bottom:8px}
+
+/* ===== chips filter ===== */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);padding:8px 18px;border-radius:999px;
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(79,70,229,.25)}
+
+/* ===== movie grid ===== */
+.grid-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(38,42,80,.16)}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.score{
+  position:absolute;top:10px;right:10px;background:rgba(30,34,51,.82);color:#ffd76a;
+  font-size:.8rem;font-weight:800;padding:3px 9px;border-radius:8px;backdrop-filter:blur(4px)
+}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-body h3{font-size:1rem;line-height:1.4}
+.card-body .meta{font-size:.8rem;color:var(--muted)}
+.card-body p{font-size:.85rem;line-height:1.6;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:8px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.8rem;font-weight:700;
+  padding:5px 12px;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:5px
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.mini-btn.liked{background:#ffe8ec;border-color:#ffa6b6;color:#e11d48}
+.mini-btn.saved{background:#fff7e6;border-color:#f7c76b;color:#b45309}
+.play-link{font-size:.84rem;font-weight:800;color:var(--brand);display:inline-flex;align-items:center;gap:4px}
+.play-link:hover{text-decoration:underline}
+.empty-tip{padding:30px;text-align:center;color:var(--muted);display:none;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ===== feature band ===== */
+.band{background:linear-gradient(135deg,#1e1b4b,#312e81 55%,#4f46e5);color:#fff}
+.band h2,.band h3{color:#fff}
+.band p{color:#c9cbf0}
+.band-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,28px);margin-top:34px}
+.band-item{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);
+  padding:26px 22px;transition:.25s;
+}
+.band-item:hover{background:rgba(255,255,255,.15);transform:translateY(-4px)}
+.band-item .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:rgba(245,158,11,.22);margin-bottom:14px;
+}
+.band-item h3{margin-bottom:8px;font-size:1.08rem}
+.band-item p{font-size:.9rem}
+
+/* ===== guide list ===== */
+.guide{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,4vw,46px);align-items:start}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px;box-shadow:var(--shadow);transition:.25s}
+.article-item:hover{border-color:#c7c4f5;transform:translateX(4px)}
+.article-item h3{font-size:1.05rem;margin-bottom:6px}
+.article-item h3 a:hover{color:var(--brand)}
+.article-item p{font-size:.9rem}
+.article-item .meta{font-size:.78rem;color:var(--muted);margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.side-card+.side-card{margin-top:20px}
+.side-card h3{font-size:1.02rem;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.rank-list li{display:flex;gap:12px;padding:9px 0;align-items:center;font-size:.9rem}
+.rank-list li+li{border-top:1px dashed var(--line)}
+.rank-num{width:24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.78rem;flex:0 0 auto}
+.rank-list li:nth-child(1) .rank-num,.rank-list li:nth-child(2) .rank-num,.rank-list li:nth-child(3) .rank-num{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.rank-list a{flex:1;font-weight:600;color:var(--ink-2)}
+.rank-list a:hover{color:var(--brand)}
+.rank-list .hits{font-size:.76rem;color:var(--muted)}
+
+/* ===== faq ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 22px;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{font-size:1.25rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{padding-bottom:18px;font-size:.9rem}
+
+/* ===== cta ===== */
+.cta{
+  background:linear-gradient(120deg,#4f46e5,#7c3aed 60%,#a855f7);border-radius:24px;color:#fff;
+  padding:clamp(30px,5vw,54px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;
+  box-shadow:0 24px 50px rgba(79,70,229,.35);
+}
+.cta h2{color:#fff;margin-bottom:10px}
+.cta p{color:#e9e6ff;font-size:.95rem}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#f3f2ff}
+
+/* ===== footer ===== */
+footer{background:#141331;color:#b9bcd8;padding:clamp(36px,5vw,58px) 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+footer .logo{color:#fff;margin-bottom:14px}
+footer p{color:#9c9fc4;font-size:.86rem}
+.foot-links li{margin-bottom:9px}
+.foot-links a{font-size:.87rem;transition:color .2s}
+.foot-links a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#8487ad}
+.foot-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.foot-tags a{font-size:.75rem;color:#b9bcd8;background:rgba(255,255,255,.07);padding:4px 11px;border-radius:999px;transition:.2s}
+.foot-tags a:hover{background:rgba(255,255,255,.18);color:#fff}
+
+/* ===== toast & modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#1e2233;color:#fff;
+  padding:11px 24px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 28px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,19,49,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:.25s;z-index:150
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:28px;transform:translateY(14px);
+  transition:.25s;box-shadow:0 30px 60px rgba(0,0,0,.25)
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.92rem;margin-bottom:18px}
+.modal-close{background:var(--brand-soft);color:var(--brand);border:none;border-radius:999px;padding:9px 22px;font-weight:700;cursor:pointer;font-family:inherit}
+.modal-close:hover{background:#e0ddff}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(79,70,229,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:120
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-media{order:-1}
+  .guide{grid-template-columns:1fr}
+  .band-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(38,42,80,.12);max-height:0;overflow:hidden;transition:max-height .3s
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:8px 5vw}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:none}
+  nav a{display:block;padding:13px 0}
+  nav a::after{display:none}
+  .menu-toggle{display:block}
+  .search-box input{width:96px}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:1fr}
+  .sec-head{align-items:flex-start}
+  .hero-stats{gap:22px}
+}
+@media (max-width:520px){
+  .grid-cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{display:none}
+  .hero-media img{aspect-ratio:16/11}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="1314电影电视剧免费观看首页">
+      <span class="logo-badge">1314</span>
+      1314电影电视剧免费观看
+    </a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门推荐</a></li>
+        <li><a href="#library">影视库</a></li>
+        <li><a href="#feature">观看优势</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" role="search" onsubmit="return false">
+        <input id="searchInput" type="search" placeholder="搜索片名 / 类型" aria-label="搜索影视片名或类型">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>今日更新 · 2026年12月3日</span>
+        <h1>1314电影电视剧免费观看，<span>一站式高清追剧体验</span></h1>
+        <p class="lead">
+          1314电影电视剧免费观看聚合院线电影、热播电视剧、口碑综艺与高分动漫，支持多端在线观看、剧集连续播放与个性化片单收藏。我们专注打造清爽的免费追剧平台，让每一次打开都是流畅、稳定、无需等待的观影时光。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即免费观看</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong><span>影视资源总量</span></div>
+          <div><strong>98%</strong><span>高清影片占比</span></div>
+          <div><strong>24h</strong><span>热门剧集更新</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="1314电影电视剧免费观看平台首页展示的影院观影氛围，屏幕前座席整齐排列" loading="eager">
+        <div class="hero-float"><i></i>当前在线观看人数 86,420</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT -->
+  <section id="hot">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="tag-line">今日热播</div>
+          <h2>1314电影电视剧免费观看热门推荐</h2>
+          <p>根据最近七天的播放量与收藏数据，为你整理出正在被大量观众追看的影视作品，涵盖悬疑、都市、科幻与家庭题材，随手点开即可在线观看。</p>
+        </div>
+        <a class="btn btn-ghost" href="#library">查看全部片库</a>
+      </div>
+
+      <div class="chips" id="chipRow" role="group" aria-label="按类型筛选热门影视">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="电影">电影</button>
+        <button class="chip" data-filter="电视剧">电视剧</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+      </div>
+
+      <div class="grid-cards" id="hotGrid">
+        <article class="card" data-tags="电影 科幻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=500&q=70" alt="科幻电影《星河回响》海报，深空星云与飞船剪影" loading="lazy">
+            <span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>星河回响</h3>
+            <div class="meta">电影 · 科幻 · 2026</div>
+            <p>一支深空探测小队在返航途中收到来自未来的求救信号，关于时间与选择的命题由此展开。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-like" data-count="1842">♥ <span>1842</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=500&q=70" alt="悬疑电视剧《暗巷回声》海报，雨夜城市街巷灯光" loading="lazy">
+            <span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>暗巷回声</h3>
+            <div class="meta">电视剧 · 悬疑 · 32集</div>
+            <p>一起沉寂十年的旧案因一段录音重现，刑警与记者的双线追查让真相逐渐浮出水面。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-like" data-count="1526">♥ <span>1526</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 都市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=500&q=70" alt="都市电视剧《城南慢生活》海报，傍晚城市天际线与暖色灯光" loading="lazy">
+            <span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>城南慢生活</h3>
+            <div class="meta">电视剧 · 都市 · 40集</div>
+            <p>三位合租青年在快节奏城市里经营一家小书店，用日常的琐碎串联起彼此的人生转机。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-like" data-count="1318">♥ <span>1318</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 家庭">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=500&q=70" alt="家庭电影《四季餐桌》海报，温馨餐桌与暖色窗帘" loading="lazy">
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>四季餐桌</h3>
+            <div class="meta">电影 · 家庭 · 2026</div>
+            <p>一家三代人在一年四季的餐桌上完成和解与告别，用食物讲述关于家的温柔答案。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-like" data-count="1104">♥ <span>1104</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影视内容，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="tag-line">完整片库</div>
+          <h2>分类齐全的免费在线观看片库</h2>
+          <p>片库按题材与形式分类管理，电影、电视剧、综艺、动漫与纪录片均可在线观看。你可以用顶部搜索框输入片名或类型，也可以点击下方分类标签快速定位。</p>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="libGrid">
+        <article class="card" data-tags="电影 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=500&q=70" alt="悬疑电影《雾港十二时》海报，雾气笼罩的港口码头" loading="lazy">
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港十二时</h3>
+            <div class="meta">电影 · 悬疑 · 128分钟</div>
+            <p>十二小时内必须破译一桩港口失踪案，每个证人的口供都像雾一样难以捉摸。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 科幻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=500&q=70" alt="科幻电视剧《第零号城市》海报，未来感城市夜景与霓虹" loading="lazy">
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>第零号城市</h3>
+            <div class="meta">电视剧 · 科幻 · 28集</div>
+            <p>当城市管理系统开始自行修改规则，一群普通居民决定找回被重写的生活记忆。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 家庭">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=500&q=70" alt="家庭电视剧《外婆的来信》海报，庭院里的旧木桌与信件" loading="lazy">
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>外婆的来信</h3>
+            <div class="meta">电视剧 · 家庭 · 36集</div>
+            <p>整理老屋时发现的一叠信件，把三代女性跨越四十年的故事重新串联起来。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 都市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=500&q=70" alt="都市电影《地铁末班车》海报，深夜地铁站台与灯光" loading="lazy">
+            <span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>地铁末班车</h3>
+            <div class="meta">电影 · 都市 · 112分钟</div>
+            <p>一趟末班车把六个陌生人的命运交汇在一起，各自的心事在终点前被轻声说出。</p>
+            <div class="card-foot">
+              <a class="play-link" href="#library">在线观看 →</a>
+              <button class="mini-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE BAND -->
+  <section id="feature" class="band">
+    <div class="container">
+      <div class="tag-line" style="color:#fbbf24">观看优势</div>
+      <h2>为什么选择 1314电影电视剧免费观看</h2>
+      <p>我们把「看得顺、找得快、播得稳」作为免费追剧平台的三条底线，从资源整理到播放体验，每个环节都为长期观看考虑。</p>
+      <div class="band-grid">
+        <div class="band-item">
+          <div class="ico">⚡</div>
+          <h3>加载迅速，播放流畅</h3>
+          <p>页面资源轻量化处理，热门影视优先缓存，进入播放页无需漫长等待，拖动进度条也能快速响应。</p>
+        </div>
+        <div class="band-item">
+          <div class="ico">🎬</div>
+          <h3>高清片源，画质清晰</h3>
+          <p>电影与电视剧以高清画质为主，支持清晰度切换，在移动网络与家庭宽带下都能获得稳定的观看体验。</p>
+        </div>
+        <div class="band-item">
+          <div class="ico">🗂️</div>
+          <h3>分类清晰，检索方便</h3>
+          <p>按电影、电视剧、科幻、都市、家庭等维度整理资源，配合搜索与标签筛选，几十秒内就能锁定想看的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="tag-line">观影指南</div>
+          <h2>更聪明的免费追剧方式</h2>
+          <p>除了直接点开播放，合理的片单管理与观看节奏能让追剧更轻松。以下内容围绕 1314电影电视剧免费观看的使用场景展开。</p>
+        </div>
+      </div>
+
+      <div class="guide">
+        <div>
+          <article class="article-item">
+            <h3><a href="#library">如何快速找到想看的电视剧</a></h3>
+            <p>先在搜索框输入片名关键词，系统会即时过滤出相关结果；若只记得类型，可点击「悬疑」「都市」等标签，从分类片库中逐层缩小范围。建议把常看的剧加入收藏，下次从收藏列表直接继续。</p>
+            <div class="meta"><span>2026-12-03</span><span>阅读约 3 分钟</span></div>
+          </article>
+
+          <article class="article-item">
+            <h3><a href="#hot">热门电影与电视剧的更新节奏</a></h3>
+            <p>热门剧集通常在更新当晚进入推荐位，电影则在可在线观看后第一时间归档。持续关注推荐板块，可以第一时了解哪些作品正在被大量观众讨论。</p>
+            <div class="meta"><span>2026-12-02</span><span>阅读约 2 分钟</span></div>
+          </article>
+
+          <article class="article-item">
+            <h3><a href="#feature">多设备观看与播放设置建议</a></h3>
+            <p>手机端建议在 Wi-Fi 环境下选择高清画质，流量紧张时切换为标准清晰度；平板与电视端可优先使用宽屏模式。若出现卡顿，可先刷新页面或切换清晰度重试。</p>
+            <div class="meta"><span>2026-12-01</span><span>阅读约 4 分钟</span></div>
+          </article>
+
+          <article class="article-item">
+            <h3><a href="#faq">建立个人片单的三个小技巧</a></h3>
+            <p>一是按心情分类，把轻松与烧脑内容分开；二是定期清理已看完的作品，保持片单清爽；三是用点赞标记想二刷的影片，让收藏与偏好一目了然。</p>
+            <div class="meta"><span>2026-11-30</span><span>阅读约 3 分钟</span></div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>本周热度排行</h3>
+            <ul class="rank-list">
+              <li><span class="rank-num">1</span><a href="#library">星河回响</a><span class="hits">98.6万</span></li>
+              <li><span class="rank-num">2</span><a href="#library">暗巷回声</a><span class="hits">87.2万</span></li>
+              <li><span class="rank-num">3</span><a href="#library">外婆的来信</a><span class="hits">79.4万</span></li>
+              <li><span class="rank-num">4</span><a href="#library">城南慢生活</a><span class="hits">71.8万</span></li>
+              <li><span class="rank-num">5</span><a href="#library">第零号城市</a><span class="hits">65.3万</span></li>
+              <li><span class="rank-num">6</span><a href="#library">四季餐桌</a><span class="hits">58.1万</span></li>
+              <li><span class="rank-num">7</span><a href="#library">雾港十二时</a><span class="hits">52.7万</span></li>
+              <li><span class="rank-num">8</span><a href="#library">地铁末班车</a><span class="hits">47.9万</span></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>快捷操作</h3>
+            <p style="font-size:.87rem;margin-bottom:14px">保存本站地址，随时回到 1314电影电视剧免费观看，继续未看完的剧集。</p>
+            <button class="btn btn-ghost" id="shareBtn" style="width:100%">复制本站链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="container" style="max-width:900px">
+      <div class="sec-head">
+        <div>
+          <div class="tag-line">常见问题</div>
+          <h2>关于 1314电影电视剧免费观看</h2>
+          <p>整理观众最常提出的问题，帮助你更顺畅地使用本站。</p>
+        </div>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">1314电影电视剧免费观看需要注册账号吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>不需要。打开页面即可浏览片库并在线观看，收藏与点赞等偏好保存在本地浏览器中，换设备后重新标记即可，不会影响观看。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">电视剧更新后会及时出现在片库中吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>热门剧集更新后会在推荐板块优先展示，同时归档到对应分类。你可以用搜索框输入剧名查看最新状态，也可以关注首页热度排行了解更新动向。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">播放卡顿或不清晰怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>建议先刷新页面，再尝试切换清晰度；若使用移动网络，可切换到 Wi-Fi 环境。部分浏览器插件可能影响播放，关闭后可获得更稳定的观看体验。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以同时在一台以上设备观看吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>本站为网页端免费观看形式，不绑定设备数量，手机、平板与电脑均可打开。若需在大屏观看，可将浏览器页面投射到电视或使用宽屏模式。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>今晚就从一部好电影开始</h2>
+          <p>海量电影与电视剧随时在线观看，收藏喜欢的作品，明天继续追更。1314电影电视剧免费观看，陪你把每个闲暇夜晚填满。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#hot">进入热门推荐</a>
+          <button class="btn btn-primary" id="feedbackBtn" style="background:rgba(255,255,255,.18);color:#fff">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-badge">1314</span>1314电影电视剧免费观看</a>
+        <p>面向影视爱好者的免费在线观看入口，汇集电影、电视剧、综艺与动漫资源，持续优化观看体验与片库结构。</p>
+        <div class="foot-tags">
+          <a href="#library">1314电影电视剧免费观看</a>
+          <a href="#library">高清影视在线观看</a>
+          <a href="#library">免费追剧平台</a>
+          <a href="#library">在线电影</a>
+        </div>
+      </div>
+      <div>
+        <h3>浏览片库</h3>
+        <ul class="foot-links">
+          <li><a href="#hot">热门推荐</a></li>
+          <li><a href="#library">最新上线</a></li>
+          <li><a href="#library">高分电影</a></li>
+          <li><a href="#library">热播电视剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul class="foot-links">
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feature">播放设置</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul class="foot-links">
+          <li><a href="#top">平台介绍</a></li>
+          <li><a href="#feature">观看优势</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+          <li><a href="#guide">更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 1314电影电视剧免费观看 · 页面内容基于公开影视资讯整理</span>
+      <span>本站为演示型品牌官网页面，影视片名与数据仅用于展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p>感谢你的反馈，我们已记录相关信息，会持续优化 1314电影电视剧免费观看的播放与检索体验。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+/* ===== 移动端导航折叠 ===== */
+const nav = document.getElementById('siteNav');
+const menuToggle = document.getElementById('menuToggle');
+menuToggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', open);
+  menuToggle.textContent = open ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.textContent = '☰';
+}));
+
+/* ===== Toast ===== */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+
+/* ===== 点赞 ===== */
+document.querySelectorAll('.js-like').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const span = btn.querySelector('span');
+    let n = parseInt(btn.dataset.count, 10);
+    const liked = btn.classList.toggle('liked');
+    n = liked ? n + 1 : n - 1;
+    btn.dataset.count = n;
+    span.textContent = n;
+    showToast(liked ? '已点赞，感谢你的喜爱' : '已取消点赞');
+  });
+});
+
+/* ===== 收藏 ===== */
+document.querySelectorAll('.js-save').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏，随时回来观看' : '已取消收藏');
+  });
+});
+
+/* ===== 标签筛选 + 前端过滤 ===== */
+const cards = Array.from(document.querySelectorAll('#hotGrid .card, #libGrid .card'));
+const emptyTip = document.getElementById('emptyTip');
+const searchInput = document.getElementById('searchInput');
+
+function applyFilter(keyword, tag){
+  let visible = 0;
+  cards.forEach(card => {
+    const text = (card.querySelector('h3').textContent + ' ' + card.querySelector('.meta').textContent + ' ' + card.querySelector('p').textContent + ' ' + card.dataset.tags).toLowerCase();
+    const kwOk = !keyword || text.includes(keyword.toLowerCase());
+    const tagOk = !tag || tag === 'all' || card.dataset.tags.includes(tag);
+    const show = kwOk && tagOk;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  emptyTip.style.display = visible ? 'none' : 'block';
+}
+
+document.querySelectorAll('#chipRow .chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('#chipRow .chip').forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    applyFilter(searchInput.value.trim(), chip.dataset.filter);
+  });
+});
+
+function doSearch(){
+  const kw = searchInput.value.trim();
+  if (!kw){
+    applyFilter('', document.querySelector('#chipRow .chip.active').dataset.filter);
+    showToast('请输入片名或类型关键词');
+    return;
+  }
+  document.querySelectorAll('#chipRow .chip').forEach(c => c.classList.remove('active'));
+  document.querySelector('#chipRow .chip[data-filter="all"]').classList.add('active');
+  applyFilter(kw, 'all');
+  showToast('已按“' + kw + '”筛选影视内容');
+}
+document.getElementById('searchBtn').addEventListener('click', doSearch);
+searchInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+/* ===== FAQ 展开折叠 ===== */
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  q.addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open);
+    if (open){
+      document.querySelectorAll('.faq-item').forEach(other => {
+        if (other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  });
+});
+
+/* ===== 复制链接 ===== */
+document.getElementById('shareBtn').addEventListener('click', () => {
+  const url = window.location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(() => showToast('链接已复制，可分享给朋友一起观看')).catch(() => showToast('复制失败，请手动复制地址栏链接'));
+  } else {
+    showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+  }
+});
+
+/* ===== 反馈弹窗 ===== */
+const modalMask = document.getElementById('modalMask');
+document.getElementById('feedbackBtn').addEventListener('click', () => {
+  modalMask.classList.add('show');
+  modalMask.setAttribute('aria-hidden', 'false');
+});
+function closeModal(){
+  modalMask.classList.remove('show');
+  modalMask.setAttribute('aria-hidden', 'true');
+}
+document.getElementById('modalClose').addEventListener('click', closeModal);
+modalMask.addEventListener('click', e => { if (e.target === modalMask) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+/* ===== 回到顶部 ===== */
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  toTop.classList.toggle('show', window.scrollY > 520);
+});
+toTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "1314电影电视剧免费观看",
+  "url": "https://www.example-1314.com/",
+  "description": "1314电影电视剧免费观看平台，汇集高分电影、热播电视剧、综艺动漫等海量影视资源，高清流畅在线观看。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "1314电影电视剧免费观看",
+    "slogan": "一站式高清在线观看与免费追剧体验"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-1314.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
